@@ -1,4 +1,4 @@
-# PoE2 Wallhack Cheat
+# Path of Exile 2 Wallhack Cheat
 
 Download: soon
 
